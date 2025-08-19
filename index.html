@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASADJON LTD</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">ASADJON LTD</div>
+    <div class="menu-icon" onclick="toggleMenu()">&#8226;&#8226;&#8226;</div>
+  </header>
+
+  <!-- Overlay Menu -->
+  <div id="overlayMenu" class="overlay">
+    <a href="javascript:void(0)" class="closebtn" onclick="toggleMenu()">&times;</a>
+    <div class="overlay-content">
+      <a href="#services" onclick="toggleMenu()">Services</a>
+      <a href="#about" onclick="toggleMenu()">About</a>
+      <a href="#contact" onclick="toggleMenu()">Contact</a>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>We build with precision and trust.</h1>
+    <p>Premium construction services for modern projects.</p>
+    <button onclick="toggleQuote()">Get Free Quote</button>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section">
+    <h2>Our Services</h2>
+    <div class="grid">
+      <div class="card">Residential Construction</div>
+      <div class="card">Commercial Projects</div>
+      <div class="card">Renovation & Remodeling</div>
+      <div class="card">Project Management</div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>ASADJON LTD company<br>
+    Address: 59 Gladstone Avenue, N22 6JY, London<br>
+    Phone: +44 7466 022373<br>
+    Email: asadjonabdulazizov@gmail.com</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>Email: asadjonabdulazizov@gmail.com</p>
+    <p>Phone: +44 7466 022373</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 ASADJON LTD. Built with care.</p>
+  </footer>
+
+  <!-- Quote Popup -->
+  <div id="quotePopup" class="popup">
+    <div class="popup-content">
+      <span class="close" onclick="toggleQuote()">&times;</span>
+      <h2>Get Your Free Quote</h2>
+      <form>
+        <input type="text" placeholder="Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Project Details" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
